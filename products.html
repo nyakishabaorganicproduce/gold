@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Products | Aurum Gold Traders</title>
+  <link rel="icon" href="assets/img/logo.svg">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a class="brand" href="index.html">
+          <img src="assets/img/logo.svg" alt="Logo">
+          <div>Aurum <span>Gold</span></div>
+        </a>
+        <div class="menu">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a class="badge" href="cart.html">Cart: <span data-cart-count>0</span></a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding:22px 0 0">
+    <div class="sectionTitle">
+      <h2>Gold Inventory</h2>
+      <div class="hint">Add to cart → checkout via WhatsApp/Email</div>
+    </div>
+    <div class="productsGrid" data-products-grid></div>
+
+    <div class="card">
+      <h3>Buyer Verification (Recommended)</h3>
+      <p style="margin:8px 0 0; color:var(--muted); font-size:14px">
+        For security and compliance, confirm buyer identity, destination, and documentation requirements (KYC/AML, assay, export permits).
+      </p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © <span id="y"></span> Aurum Gold Traders
+    </div>
+  </footer>
+
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

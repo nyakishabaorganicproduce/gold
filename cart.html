@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cart | Aurum Gold Traders</title>
+  <link rel="icon" href="assets/img/logo.svg">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a class="brand" href="index.html">
+          <img src="assets/img/logo.svg" alt="Logo">
+          <div>Aurum <span>Gold</span></div>
+        </a>
+        <div class="menu">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a class="badge" href="cart.html">Cart: <span data-cart-count>0</span></a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding:22px 0 0">
+    <div class="sectionTitle">
+      <h2>Your Cart</h2>
+      <div class="hint">Inquiry checkout (no online payment)</div>
+    </div>
+
+    <div class="card" data-cart-empty style="display:none">
+      Your cart is empty. Go to <a href="products.html" style="color:var(--gold)">Products</a> to add items.
+    </div>
+
+    <div class="split">
+      <div>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Unit</th>
+              <th>Qty</th>
+              <th>Line</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody data-cart-body></tbody>
+        </table>
+      </div>
+
+      <aside class="summary">
+        <h3>Order Summary</h3>
+        <div class="line"><span>Subtotal</span><span data-subtotal>USD 0</span></div>
+        <div class="line"><span>Total</span><span class="total" data-total>USD 0</span></div>
+
+        <div class="note" data-por-note style="display:none">
+          Some items are marked “Price on request”. Your inquiry will request a quote.
+        </div>
+
+        <div style="margin-top:12px">
+          <label class="smallPrint">Add a note for the seller (optional)</label>
+          <textarea data-checkout-note placeholder="e.g. Destination country, preferred inspection method, required documents..."></textarea>
+        </div>
+
+        <div class="ctaRow" style="margin-top:12px">
+          <button class="btn btnGold" data-checkout-wa>Checkout via WhatsApp</button>
+          <button class="btn" data-checkout-email>Checkout via Email</button>
+        </div>
+
+        <div class="smallPrint" style="margin-top:10px">
+          Tip: For high-value commodities, use verified inspections and secure delivery terms.
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © <span id="y"></span> Aurum Gold Traders
+    </div>
+  </footer>
+
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

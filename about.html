@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About | Aurum Gold Traders</title>
+  <link rel="icon" href="assets/img/logo.svg">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a class="brand" href="index.html">
+          <img src="assets/img/logo.svg" alt="Logo">
+          <div>Aurum <span>Gold</span></div>
+        </a>
+        <div class="menu">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a class="badge" href="cart.html">Cart: <span data-cart-count>0</span></a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding:22px 0 0">
+    <div class="sectionTitle">
+      <h2>About Us</h2>
+      <div class="hint">Credibility-first profile</div>
+    </div>
+
+    <div class="card">
+      <h3>Who we are</h3>
+      <p style="color:var(--muted); margin:8px 0 0">
+        Aurum Gold Traders is a commodity trading business focused on structured supply, professional buyer handling,
+        and transparent inquiry-based sales.
+      </p>
+    </div>
+
+    <div class="grid3">
+      <div class="card">
+        <h3>Documentation</h3>
+        <p>We support the appropriate paperwork depending on destination requirements and buyer verification.</p>
+      </div>
+      <div class="card">
+        <h3>Inspection</h3>
+        <p>Assay, third-party inspection, and verification options for qualified buyers.</p>
+      </div>
+      <div class="card">
+        <h3>Delivery</h3>
+        <p>Structured delivery terms and secure handover options.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Compliance note</h3>
+      <p style="color:var(--muted); margin:8px 0 0">
+        Gold trading often requires strict compliance (KYC/AML, licensing, customs, export permits). This website supports
+        professional inquiries; you should operate within applicable laws and regulations.
+      </p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © <span id="y"></span> Aurum Gold Traders
+    </div>
+  </footer>
+
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

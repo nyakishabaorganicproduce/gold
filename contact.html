@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact | Aurum Gold Traders</title>
+  <link rel="icon" href="assets/img/logo.svg">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a class="brand" href="index.html">
+          <img src="assets/img/logo.svg" alt="Logo">
+          <div>Aurum <span>Gold</span></div>
+        </a>
+        <div class="menu">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a class="badge" href="cart.html">Cart: <span data-cart-count>0</span></a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding:22px 0 0">
+    <div class="sectionTitle">
+      <h2>Contact</h2>
+      <div class="hint">Inquiries handled professionally</div>
+    </div>
+
+    <div class="card">
+      <h3>Send an inquiry</h3>
+      <form class="form" data-contact-form>
+        <input name="name" placeholder="Your name / company" required />
+        <input name="email" type="email" placeholder="Your email" required />
+        <select name="topic">
+          <option>Purchase inquiry</option>
+          <option>Supply partnership</option>
+          <option>Inspection / verification</option>
+          <option>Other</option>
+        </select>
+        <textarea name="message" placeholder="Message (destination country, quantity, preferred inspection, documentation needs...)" required></textarea>
+        <button class="btn btnGold" type="submit">Send via WhatsApp</button>
+        <div class="smallPrint">This form opens WhatsApp with your message. For email checkout, use the cart page.</div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © <span id="y"></span> Aurum Gold Traders
+    </div>
+  </footer>
+
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

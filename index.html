@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aurum Gold Traders | Premium Gold Supply</title>
+  <meta name="description" content="Gold supply and trading with product listings, inquiry checkout, and secure buyer communication." />
+  <link rel="icon" href="assets/img/logo.svg">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a class="brand" href="index.html">
+          <img src="assets/img/logo.svg" alt="Logo">
+          <div>Aurum <span>Gold</span></div>
+        </a>
+        <div class="menu">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a class="badge" href="cart.html">Cart: <span data-cart-count>0</span></a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container hero">
+    <section class="heroWrap">
+      <div class="heroCard">
+        <div class="heroText">
+          <div class="kicker">Verified inquiries • Professional handling</div>
+          <h1>Sell and source gold with clarity, trust, and speed.</h1>
+          <p class="lead">
+            Showcase your gold inventory online with strong branding, product photos, and a clean inquiry flow.
+            Buyers can add items to cart and check out via WhatsApp or email.
+          </p>
+          <div class="ctaRow">
+            <a class="btn btnGold" href="products.html">Browse Gold Inventory</a>
+            <a class="btn" href="contact.html">Request Verification & Terms</a>
+            <a class="btn" href="cart.html">Open Cart (<span data-cart-count>0</span>)</a>
+          </div>
+          <div class="smallPrint">
+            Compliance note: Ensure your business follows local and international regulations (KYC/AML, export licensing, customs).
+          </div>
+        </div>
+      </div>
+
+      <div class="heroCard heroImg">
+        <img src="assets/img/hero-gold.jpg" alt="Gold hero">
+        <div class="overlay"></div>
+      </div>
+    </section>
+
+    <section class="grid3">
+      <div class="card">
+        <h3>Premium Presentation</h3>
+        <p>Luxury look designed for high-trust commodities like gold.</p>
+      </div>
+      <div class="card">
+        <h3>Inquiry Checkout</h3>
+        <p>Cart + checkout via WhatsApp/Email, so you can start selling immediately.</p>
+      </div>
+      <div class="card">
+        <h3>Easy Editing</h3>
+        <p>Replace product pictures, descriptions, and prices in one file.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="sectionTitle">
+        <h2>Featured Inventory</h2>
+        <div class="hint">Replace images/prices anytime</div>
+      </div>
+      <div class="productsGrid" data-products-grid></div>
+    </section>
+
+    <section class="card">
+      <h3>How buyers purchase</h3>
+      <p class="lead" style="margin:8px 0 0; color:var(--muted); font-size:14px">
+        1) Buyer selects products → 2) Adds to cart → 3) Sends inquiry/PO via WhatsApp or email →
+        4) You confirm availability, pricing, documentation, inspection, delivery terms.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © <span id="y"></span> Aurum Gold Traders • All rights reserved
+      <div class="smallPrint">This website template does not process payments. It supports inquiry-based sales and documentation workflows.</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
